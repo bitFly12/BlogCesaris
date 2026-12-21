@@ -407,9 +407,11 @@ li {
     content: "";
     position: absolute;
     inset: 0;
-    background: url("../assets/logo.png") center / contain no-repeat;
-    opacity: 0.13;
-    transform: scale(1.18);
+    background-image: url("../assets/logo.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: auto 95%;
+    opacity: 0.16;
     pointer-events: none;
 }
 
@@ -476,9 +478,11 @@ li {
     content: "";
     position: absolute;
     inset: 0;
-    background: url("../assets/logo.png") center / contain no-repeat;
-    opacity: 0.11;
-    transform: scale(1.12);
+    background-image: url("../assets/logo.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: auto 95%;
+    opacity: 0.14;
     pointer-events: none;
 }
 
