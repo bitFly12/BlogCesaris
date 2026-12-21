@@ -39,135 +39,100 @@ window.BLOG_CATEGORIES = [
 
 window.BLOG_ARTICLES = [
     {
-        id: "come-organizzare-lo-studio-tra-verifiche-e-laboratori",
-        titolo: "Come organizzare lo studio tra verifiche e laboratori",
+        id: "venerdi-nero-caloriferi-freddo-assenza",
+        titolo: "Venerdì 4 novembre: caloriferi spenti, caos comunicazioni e l'assenza confermata",
         categoria: "Scuola",
-        autore: "Redazione BlogCesaris",
-        data: "2025-10-14",
-        tempoLettura: "3 min",
-        estratto: "Tra interrogazioni, verifiche scritte e ore di laboratorio, arrivare a fine mese senza accumulare arretrati richiede un metodo semplice. Ecco alcune abitudini pratiche per gestire meglio il tempo all'Istituto Cesaris.",
-        immagine: "assets/scuola-studio.jpg",
-        immagineAlt: "Scrivania di studio con quaderni aperti, agenda settimanale e portatile vicino alla finestra",
+        autore: "Uno Studente del Cesaris",
+        data: "2026-11-04",
+        tempoLettura: "4 min",
+        estratto: "Siamo entrati che si gelava, siamo usciti convinti di aver ragione, siamo finiti con l'assenza sul registro. Ecco cosa è successo davvero nella mattinata più fredda dell'anno.",
+        immagine: "assets/caloriferi-freddo-scuola.jpeg",
+        immagineAlt: "Studenti con giacca e cappuccio in classe, termometro che segna 12 gradi",
         contenuto: [
-            "Pianificare la settimana senza farsi travolgere. All'istituto tecnico il ritmo cambia spesso: ci sono giorni leggeri e giornate piene tra teoria, esercitazioni e consegne. Il modo più efficace per non perdere il filo è dedicare dieci minuti la domenica sera a segnare solo le scadenze reali della settimana.",
-            "Non serve un calendario complicato: basta dividere i compiti in blocchi brevi, dando priorità a ciò che richiede più concentrazione, come un argomento di indirizzo o una relazione da consegnare.",
-            "Il valore del lavoro in laboratorio. Molti concetti diventano chiari solo quando si passa dalla teoria alla pratica. Rivedere gli appunti subito dopo una lezione in aula o in laboratorio riduce il tempo necessario prima della verifica.",
-            "Anche annotare gli errori più frequenti su un foglio dedicato aiuta a capire dove intervenire. Chiedere aiuto in tempo, confrontandosi con i compagni o facendo domande mirate in classe, evita di accumulare lacune."
+            "Ore 8:00. Entriamo in classe e sembra di stare in un freezer. I caloriferi sono freddi come il marmo. Dopo un'ora passata a scrivere con i guanti e a sbuffare nuvolette di vapore, la voce inizia a girare: 'Il vicepreside ha detto che possiamo andare a casa'. Il panico misto a gioia si diffonde nei corridoi.",
+            "C'è chi chiama i genitori, chi corre verso il cancello. Le comunicazioni sono un disastro: i rappresentanti dicono una cosa, i bidelli un'altra. Verso le 10:00, metà scuola è fuori dal cancello, pronta a godersi un giorno di vacanza forzata. Ma poi, il colpo di scena degno di un film horror.",
+            "Sotto gli occhi increduli di chi era rimasto, i caloriferi iniziano a borbottare. Mezz'ora dopo, le aule sono tiepide. La circolare ufficiale arriva come una doccia gelata (ironico, no?): 'Le lezioni proseguono regolarmente'. E chi è già sul treno o a casa? Assenza. Nonostante il freddo, nonostante il casino delle comunicazioni.",
+            "È finita con i commenti furiosi sui gruppi classe e la sensazione che, alla fine, a rimetterci siamo sempre noi. La prossima volta, prima di uscire, aspetteremo di vedere i termosifoni fumare."
         ]
     },
     {
-        id: "pendolari-e-servizi-sul-territorio-cosa-serve-davvero",
-        titolo: "Pendolari e servizi sul territorio: cosa serve davvero",
+        id: "odissea-trenord-pendolari-codogno-lodi",
+        titolo: "La 7:42 non esiste: diario di un pendolare tra Codogno e Casale",
         categoria: "Attualità",
-        autore: "Redazione BlogCesaris",
-        data: "2025-11-18",
+        autore: "Un Pendolare disperato",
+        data: "2026-11-18",
         tempoLettura: "3 min",
-        estratto: "Ogni mattina centinaia di studenti e lavoratori si spostano tra i comuni della Bassa lodigiana per raggiungere scuola, lavoro e servizi. Un quadro concreto sulle esigenze quotidiane di chi vive il territorio.",
-        immagine: "assets/attualita-pendolari.jpg",
-        immagineAlt: "Banchina di una stazione ferroviaria regionale in una cittadina del nord Italia all'alba",
+        estratto: "Non è un treno, è un miraggio. Vi racconto cosa vuol dire essere un pendolare del Cesaris quando l'app di Trenord decide di giocare con i tuoi nervi.",
+        immagine: "assets/pendolari-stazione-alba.jpeg",
+        immagineAlt: "Gruppo di studenti stanchi e infreddoliti sulla banchina della stazione di Casalpusterlengo",
         contenuto: [
-            "Spostamenti quotidiani e puntualità. Per chi frequenta le scuole superiori a Casalpusterlengo, la giornata inizia spesso molto prima del suono della campanella. Autobus, treni e coincidenze condizionano non solo l'orario di ingresso, ma anche la possibilità di fermarsi per attività pomeridiane.",
-            "Spazi di studio e connessione. Negli ultimi anni è cresciuta l'attenzione verso luoghi accessibili dove fermarsi a studiare, lavorare su un computer o incontrarsi per un progetto di gruppo.",
-            "Una rete di servizi affidabile, aule aperte e informazioni chiare sugli orari restano elementi decisivi per rendere più vivibili i paesi della zona. Informazione locale chiara e verificata, senza allarmismi, aiuta tutta la comunità."
+            "Casalpusterlengo, binario 1. L'alba è bellissima, ma se hai i piedi congelati e la prima ora c'è la verifica di meccanica, la poesia sparisce in fretta. La 7:42 è il treno della speranza. Se arriva, entri puntuale. Se sparisce, sei finito.",
+            "Oggi l'app segnava '+5'. Poi '+10'. Poi, come per magia, è scomparsa dai monitor. Nessun annuncio, solo noi studenti che ci guardiamo con la faccia di chi sa già che dovrà correre dalla stazione alla scuola come se fossimo alle Olimpiadi, sperando che il prof di turno abbia pietà.",
+            "La cosa più assurda? Vedere il treno che passa a tutta velocità senza fermarsi, mentre noi restiamo lì a chiederci perché abbiamo scelto una scuola così lontana da casa. Essere pendolari al Cesaris non è solo viaggiare, è una prova di resistenza psicologica."
         ]
     },
     {
-        id: "leggere-il-territorio-tra-biblioteche-e-memorie-locali",
-        titolo: "Leggere il territorio tra biblioteche e memorie locali",
-        categoria: "Cultura",
-        autore: "Redazione BlogCesaris",
-        data: "2026-01-27",
-        tempoLettura: "3 min",
-        estratto: "La cultura non vive solo nei grandi musei o nei libri di testo: passa anche dalle biblioteche comunali, dalle storie di paese e dalle mostre aperte al pubblico. Un invito a riscoprire ciò che abbiamo vicino.",
-        immagine: "assets/cultura-biblioteca.jpg",
-        immagineAlt: "Interno di una biblioteca pubblica italiana con scaffali in legno e tavoli da lettura",
-        contenuto: [
-            "Le biblioteche come presidio quotidiano. Spesso si pensa alla biblioteca solo quando serve un volume per una ricerca, ma resta uno degli spazi più accessibili per studiare e scoprire temi nuovi.",
-            "Storie di quartiere e memoria condivisa. Ogni comune conserva fotografie, documenti e racconti che spiegano come sono cambiate le abitudini nel tempo. Mettere in dialogo generazioni diverse dà senso anche alle materie scolastiche.",
-            "Nuovi linguaggi per raccontare la cultura. Oggi la divulgazione passa anche da blog scolastici, podcast e brevi video documentari, a patto di mantenere cura nella ricerca e rispetto per il contesto."
-        ]
-    },
-    {
-        id: "sport-scolastico-perche-vale-quanto-una-competizione",
-        titolo: "Sport scolastico: perché vale quanto una competizione",
-        categoria: "Sport",
-        autore: "Redazione BlogCesaris",
-        data: "2026-03-09",
-        tempoLettura: "3 min",
-        estratto: "Tornei d'istituto, attività motoria e squadre locali offrono agli studenti una pausa necessaria dai banchi. Ecco cosa insegna davvero lo sport vissuto a scuola, al di là del risultato.",
-        immagine: "assets/sport-palestra.jpg",
-        immagineAlt: "Palestra scolastica luminosa con parquet, rete da pallavolo e canestro da basket",
-        contenuto: [
-            "Squadra, rispetto e gestione della pressione. Partecipare a un torneo tra classi o a un'attività sportiva scolastica mette alla prova la capacità di collaborare, ascoltare i compagni e accettare una sconfitta.",
-            "Muoversi in una giornata sedentaria. Passare molte ore seduti tra lezioni e studio a casa pesa su attenzione e postura; anche poche sessioni settimanali aiutano a rientrare in classe con maggiore lucidità.",
-            "Inclusione oltre il livello agonistico. Creare occasioni aperte a tutti valorizza l'impegno e rafforza il senso di appartenenza all'istituto."
-        ]
-    },
-    {
-        id: "intelligenza-artificiale-a-scuola-strumento-non-scorciatoia",
-        titolo: "Intelligenza artificiale a scuola: strumento, non scorciatoia",
+        id: "laboratorio-informatica-cavi-connessione-saltata",
+        titolo: "Giallo in Lab 4: connessione saltata e il mistero dei cavi scollegati",
         categoria: "Tecnologia",
-        autore: "Redazione BlogCesaris",
-        data: "2026-04-22",
+        autore: "Un programmatore disperato",
+        data: "2026-11-25",
         tempoLettura: "3 min",
-        estratto: "Gli strumenti di intelligenza artificiale sono ormai entrati nella routine di chi studia e programma. Capire dove aiutano davvero e dove rischiano di bloccare l'apprendimento è una competenza chiave.",
-        immagine: "assets/tecnologia-ai-scuola.jpg",
-        immagineAlt: "Postazione di laboratorio informatico con portatile che mostra codice sorgente e quaderno per appunti",
+        estratto: "Metà codice scritto, l'altra metà nella testa, e poi il buio. Quando la rete cade durante la consegna, non è tecnologia, è una tragedia greca.",
+        immagine: "assets/laboratorio-caos.jpeg",
+        immagineAlt: "Postazione di laboratorio informatico con schermi che mostrano errori di rete",
         contenuto: [
-            "Cosa fa bene l'AI e dove sbaglia. Nel lavoro quotidiano, soprattutto in ambito informatico, l'AI può velocizzare la ricerca di sintassi, la rilettura di un testo o la generazione di esempi di partenza.",
-            "Resta però soggetta a errori, imprecisioni e risposte inventate: senza controllo umano il rischio è copiare un bug o un concetto sbagliato.",
-            "Leggere il codice prima di incollarlo e rispettare regole chiare di trasparenza restano fondamentali: l'obiettivo non è vietare la tecnologia, ma usarla con spirito critico."
+            "Eravamo tutti lì, concentrati sul Java, il ticchettio delle tastiere era l'unico suono nel Lab 4. Mancavano dieci minuti alla fine della verifica. Improvvisamente, il silenzio. 'Prof, non carica più'. 'Prof, GitHub non va'.",
+            "La rete è saltata. Qualcuno dice che un cavo è stato calpestato, altri sospettano che il server abbia deciso di scioperare. La faccia del prof è passata dal 'sarà un attimo' al 'panico totale'. Noi? Noi abbiamo visto ore di debug svanire nel nulla perché il salvataggio automatico non aveva fatto il suo dovere.",
+            "In quel momento capisci che puoi avere il PC più veloce del mondo, ma se un cavo ethernet decide di darti l'addio, sei solo un ragazzo triste davanti a uno schermo nero. Alla fine abbiamo consegnato su chiavetta, manco fossimo nel 2005."
         ]
     },
     {
-        id: "diploma-e-primi-passi-costruire-esperienze-reali",
-        titolo: "Diploma e primi passi: costruire esperienze reali",
+        id: "macchinette-intervallo-lotta-per-il-cibo",
+        titolo: "Assalto alle macchinette: i 10 minuti più lunghi della giornata",
+        categoria: "Scuola",
+        autore: "Uno Studente affamato",
+        data: "2026-12-05",
+        tempoLettura: "2 min",
+        estratto: "Niente bar? Nessun problema, ci sono le macchinette. O meglio, c'è la fila infinita davanti alle macchinette. Ecco la cronaca di un intervallo tipo.",
+        immagine: "assets/macchinette-scuola.jpeg",
+        immagineAlt: "Studenti in fila davanti alle macchinette automatiche nel corridoio della scuola",
+        contenuto: [
+            "Suona la campanella. Non è un segnale di riposo, è lo sparo d'inizio di una gara. L'obiettivo è uno solo: la macchinetta del corridoio C. Se arrivi primo, hai le patatine. Se arrivi decimo, ti accontenti di quel pacchetto di cracker integrali che sta lì da ottobre.",
+            "La tensione sale quando la moneta non viene accettata. La sputi, la sfreghi sui pantaloni, la rimetti dentro. Niente. Intanto dietro di te la fila preme, qualcuno sbuffa, un altro ti chiede se hai due euro in pezzi da cinquanta centesimi. È un mercato, non un corridoio.",
+            "E poi c'è il dramma supremo: il prodotto che resta incastrato a metà. Lo guardi lì, appeso alla spirale, e capisci che oggi la tua merenda resterà un sogno. Cinque minuti dopo, la campanella richiama tutti in classe. Torniamo ai banchi affamati, ma pronti a riprovarci domani."
+        ]
+    },
+    {
+        id: "assemblea-istituto-palestra-proposte-scartate",
+        titolo: "Assemblea in palestra: tra la voglia di cambiare e i soliti problemi tecnici",
         categoria: "Opinioni",
         autore: "Redazione BlogCesaris",
-        data: "2026-05-15",
+        data: "2026-12-15",
         tempoLettura: "3 min",
-        estratto: "L'ultimo anno di superiori porta con sé domande su esame, università e lavoro. Puntare su piccoli progetti concreti può aiutare a chiarirsi le idee molto più delle teorie astratte.",
-        immagine: "assets/opinioni-futuro.jpg",
-        immagineAlt: "Scrivania minimalista vicino alla finestra con quaderno aperto, penna blu scuro e portatile chiuso",
+        estratto: "Palestra gelata, microfoni che fischiano e noi che cerchiamo di farci sentire. L'assemblea è il momento in cui la scuola diventa nostra, o almeno ci proviamo.",
+        immagine: "assets/assemblea-palestra.jpeg",
+        immagineAlt: "Palestra piena di studenti, rappresentanti su un tavolino con microfono",
         contenuto: [
-            "Il valore di fare qualcosa di proprio. Studiare è indispensabile, ma spesso è solo mettendo le mani su un progetto reale che si capisce cosa piace davvero e come gestire imprevisti e scadenze.",
-            "Non serve avere già tutto deciso. Provare, sbagliare in sicurezza e correggere la rotta fa parte della crescita, a patto di restare curiosi e costanti.",
-            "Restare ancorati alla realtà. Costruire competenze solide passo dopo passo resta la strada più affidabile per il futuro."
+            "Entrare in palestra per l'assemblea è sempre un'esperienza. L'odore di gomma, il freddo che sale dalle suole e quel brusio di centinaia di persone che non vedono l'ora di saltare un'ora di mate. Ma quest'anno l'aria era diversa, c'era voglia di parlare di cose serie.",
+            "Peccato che l'impianto audio abbia deciso di remare contro. Ogni volta che un rappresentante provava a fare un discorso serio sulla manutenzione o sui laboratori, un fischio assordante copriva tutto. Abbiamo passato metà tempo a urlare 'non si sente!' e l'altra metà a cercare di non congelare sui gradoni.",
+            "Nonostante tutto, vedere i ragazzi di quinta che si battono per migliorare la scuola per chi verrà dopo fa effetto. Magari non risolveremo tutto oggi, ma almeno abbiamo dimostrato che al Cesaris non stiamo solo a scaldare (poco) i banchi."
         ]
     },
     {
-        id: "benvenuti-sul-nuovo-blogcesaris-il-giornale-cambia-casa-e-si-rinnova",
-        titolo: "Benvenuti sul nuovo BlogCesaris: il giornale cambia casa e si rinnova",
-        categoria: "Scuola",
-        autore: "Redazione BlogCesaris",
-        data: "2026-10-12",
-        tempoLettura: "2 min",
-        estratto: "Il giornale scolastico dell'Istituto Cesaris di Casalpusterlengo si sposta su blogcesaris.it con una versione statica più leggera, leggibile da telefono e senza account obbligatori.",
-        immagine: "",
-        immagineAlt: "",
+        id: "intervallo-5-minuti-record-mondiale",
+        titolo: "Intervallo di 5 minuti: il record mondiale di velocità del Cesaris",
+        categoria: "Opinioni",
+        autore: "Uno Studente senza fiato",
+        data: "2026-12-18",
+        tempoLettura: "1 min",
+        estratto: "In altri posti lo chiamano riposo. Qui al Cesaris lo chiamano 'corsa contro il tempo'. Ecco perché 300 secondi non bastano neanche per sbadigliare.",
+        immagine: "assets/orologio-scuola.jpeg",
+        immagineAlt: "Orologio da parete di una scuola che segna la fine dell'intervallo",
         contenuto: [
-            "Da oggi il giornale scolastico dell'Istituto Cesaris è online sul nuovo dominio blogcesaris.it. Il sito è stato riprogettato con l'obiettivo di offrire una lettura semplice, ordinata e rapida su qualsiasi dispositivo, soprattutto da smartphone.",
-            "Abbiamo scelto una struttura statica senza registrazione obbligatoria, senza database esterni e senza cookie di profilazione. Questo rende ogni pagina più veloce da caricare e riduce al minimo i dati trattati.",
-            "Nella home trovi direttamente gli articoli pubblicati dalla redazione. Tutte le altre sezioni, come le categorie, le informazioni sul progetto, le linee guida, il codice deontologico e i contatti, sono raccolte nel menu in alto.",
-            "Se vuoi proporre un tema, segnalare una correzione o scrivere un pezzo per il giornale, puoi contattare la redazione all'indirizzo help@blogcesaris.it."
-        ]
-    },
-    {
-        id: "come-entrare-nella-redazione-blogcesaris",
-        titolo: "Come entrare nella redazione di BlogCesaris e inviare il tuo primo articolo",
-        categoria: "Attualità",
-        autore: "Redazione BlogCesaris",
-        data: "2025-09-18",
-        tempoLettura: "3 min",
-        estratto: "Guida pratica per gli studenti dell'Istituto Cesaris che vogliono collaborare al giornale scolastico: cosa serve, quali regole seguire e come candidarsi via email.",
-        immagine: "",
-        immagineAlt: "",
-        contenuto: [
-            "Partecipare al giornale scolastico significa raccontare ciò che succede all'Istituto Cesaris e a Casalpusterlengo con un linguaggio chiaro, verificato e rispettoso di tutti.",
-            "Prima di inviare la tua candidatura è richiesta la lettura di due documenti brevi: le Linee guida della community e il Codice deontologico del reporter, entrambi raggiungibili dal menu del sito.",
-            "I punti chiave sono semplici: verificare sempre le fonti, evitare plagio, non superare il 50% di contenuti generati con intelligenza artificiale, rispettare la privacy delle persone citate e scrivere in italiano diretto e comprensibile.",
-            "Per candidarti invia un'email a help@blogcesaris.it indicando nome, cognome, classe, le categorie che ti interessano (ad esempio Scuola, Sport, Cultura, Tecnologia o Opinioni) e una breve idea per il tuo primo articolo.",
-            "La redazione risponde dal lunedì al venerdì, dalle 08:00 alle 20:00."
+            "Cinque minuti. 300 secondi. Al Cesaris l'intervallo non è una pausa, è una disciplina olimpica. Appena suona la campanella devi decidere: o vai in bagno, o vai alla macchinetta, o parli con qualcuno. Scegliere due di queste cose significa arrivare in ritardo alla lezione successiva.",
+            "Il tempo di chiudere il libro, alzarsi e arrivare nel corridoio, e sono già passati due minuti. Se poi la macchinetta decide di non leggere la moneta, la tua colazione diventa ufficialmente il tuo pranzo. Cinque minuti bastano appena per ricordarsi come ci si chiama, non certo per riposare il cervello dopo due ore di elettronica o sistemi.",
+            "Ma forse è un allenamento segreto: ci preparano a un futuro dove tutto è veloce, frenetico e senza pause. O forse, più semplicemente, chi ha deciso l'orario non ha mai provato a fare le scale del Cesaris in meno di 60 secondi."
         ]
     }
 ];
