@@ -40,99 +40,58 @@ window.BLOG_CATEGORIES = [
 window.BLOG_ARTICLES = [
     {
         id: "venerdi-nero-caloriferi-freddo-assenza",
-        titolo: "Mercoledì 4 novembre: caloriferi spenti, caos comunicazioni e l'assenza confermata",
+        titolo: "Mercoledì 4 novembre: i caloriferi spenti, il caos delle comunicazioni e l’assenza confermata.",
         categoria: "Scuola",
-        autore: "Uno Studente del Cesaris",
+        autore: "Luigi Pace",
         data: "2026-11-04",
         tempoLettura: "4 min",
         estratto: "Siamo entrati che si gelava, siamo usciti convinti di aver ragione, siamo finiti con l'assenza sul registro. Ecco cosa è successo davvero nella mattinata più fredda dell'anno.",
-        immagine: "assets/caloriferi-freddo-scuola.jpeg",
-        immagineAlt: "Studenti con giacca e cappuccio in classe, termometro che segna 12 gradi",
         contenuto: [
-            "Ore 8:00. Entriamo in classe e sembra di stare in un freezer. I caloriferi sono freddi come il marmo. Dopo un'ora passata a scrivere con i guanti e a sbuffare nuvolette di vapore, la voce inizia a girare: 'Il vicepreside ha detto che possiamo andare a casa'. Il panico misto a gioia si diffonde nei corridoi.",
-            "C'è chi chiama i genitori, chi corre verso il cancello. Le comunicazioni sono un disastro: i rappresentanti dicono una cosa, i bidelli un'altra. Verso le 10:00, metà scuola è fuori dal cancello, pronta a godersi un giorno di vacanza forzata. Ma poi, il colpo di scena degno di un film horror.",
-            "Sotto gli occhi increduli di chi era rimasto, i caloriferi iniziano a borbottare. Mezz'ora dopo, le aule sono tiepide. La circolare ufficiale arriva come una doccia gelata (ironico, no?): 'Le lezioni proseguono regolarmente'. E chi è già sul treno o a casa? Assenza. Nonostante il freddo, nonostante il casino delle comunicazioni.",
-            "È finita con i commenti furiosi sui gruppi classe e la sensazione che, alla fine, a rimetterci siamo sempre noi. La prossima volta, prima di uscire, aspetteremo di vedere i termosifoni fumare."
+            "Ore 8:00. Entriamo in classe e subito si capisce che qualcosa non va. L’aria è gelida. I caloriferi sono freddi come pietra. Passiamo la prima ora a scrivere con i guanti, a tremare e a vedere le nostre esalazioni formare piccole nuvole nell’aria. Poi, una voce si diffonde come un’onda. «Il vicepreside ha detto che possiamo andare a casa». Il panico diventa gioia. Le parole volano, le persone corrono. Chi chiama i genitori, chi corre verso il cancello d’uscita. Ma le comunicazioni sono un disastro. I rappresentanti dicono una cosa, i bidelli un'altra. Tra una frase e l'altra, il caos cresce. Verso le 10:00, metà della scuola è già fuori. Tutti pronti per una giornata di vacanza che non avrebbero mai voluto.",
+            "E poi arriva il colpo di scena. Quello che sembra uscito da un film horror. Mentre alcuni sono già in strada, altri restano a guardare. I caloriferi, dopo una mezz’oretta di silenzio, cominciano a borbottare. Poi, piano, si riscaldano. Le aule diventano tiepide. Eppure, proprio in quel momento, arriva la circolare ufficiale. Come una doccia gelata che ti ricorda che non è finita. Dice: «Le lezioni proseguono regolarmente».",
+            "Ma chi è già a casa? Chi è salito sul treno? Chi ha preso il bus? Tutti. Perché, nonostante il freddo, nonostante il caos, sono stati messi in assenza. Nonostante i caloriferi fossero tornati a funzionare, nonostante fosse tornato il calore. I commenti nei gruppi classe sono furiosi. Si parla di gaffe, di gestione disastrosa, di trascuratezza. E alla fine, come sempre, a rimetterci siamo noi.",
+            "La prossima volta, se vuoi andare a casa, aspetta di vedere i termosifoni fumare. Prima di andartene, aspetta di essere sicuro. Perché qui, a volte, il freddo non è solo una questione di temperatura. È un problema di comunicazione, di rispetto, di rispetto dei ragazzi."
         ]
     },
     {
         id: "odissea-trenord-pendolari-codogno-lodi",
         titolo: "La 7:42 non esiste: diario di un pendolare tra Codogno e Casale",
         categoria: "Attualità",
-        autore: "Un Pendolare disperato",
+        autore: "Giacomo Bianchi",
         data: "2026-11-18",
         tempoLettura: "3 min",
         estratto: "Non è un treno, è un miraggio. Vi racconto cosa vuol dire essere un pendolare del Cesaris quando l'app di Trenord decide di giocare con i tuoi nervi.",
-        immagine: "assets/pendolari-stazione-alba.jpeg",
-        immagineAlt: "Gruppo di studenti stanchi e infreddoliti sulla banchina della stazione di Casalpusterlengo",
         contenuto: [
-            "Casalpusterlengo, binario 1. L'alba è bellissima, ma se hai i piedi congelati e la prima ora c'è la verifica di meccanica, la poesia sparisce in fretta. La 7:42 è il treno della speranza. Se arriva, entri puntuale. Se sparisce, sei finito.",
-            "Oggi l'app segnava '+5'. Poi '+10'. Poi, come per magia, è scomparsa dai monitor. Nessun annuncio, solo noi studenti che ci guardiamo con la faccia di chi sa già che dovrà correre dalla stazione alla scuola come se fossimo alle Olimpiadi, sperando che il prof di turno abbia pietà.",
+            "Casalpusterlengo, binario 1. L'alba è bellissima, ma se hai i piedi congelati e la prima ora c’è la verifica di meccanica, la poesia sparisce in fretta. La 7:42 è il treno della speranza. Se arriva, entri puntuale. Se sparisce, sei finito. Oggi l’app segnava ‘+5’. Poi ‘+10’. Poi, come per magia, è scomparsa dai monitor. Nessun annuncio, solo noi studenti che ci guardiamo con la faccia di chi sa già che dovrà correre dalla stazione alla scuola come se fossimo alle Olimpiadi, sperando che il prof di turno abbia pietà.",
             "La cosa più assurda? Vedere il treno che passa a tutta velocità senza fermarsi, mentre noi restiamo lì a chiederci perché abbiamo scelto una scuola così lontana da casa. Essere pendolari al Cesaris non è solo viaggiare, è una prova di resistenza psicologica."
         ]
     },
     {
         id: "laboratorio-informatica-cavi-connessione-saltata",
-        titolo: "Giallo in Lab 4: connessione saltata e il mistero dei cavi scollegati",
+        titolo: "Giallo in Lab 4: microfoni in tilt e cavi misteriosamente scollegati",
         categoria: "Tecnologia",
-        autore: "Un programmatore disperato",
+        autore: "Gabriele Ximenes",
         data: "2026-11-25",
         tempoLettura: "3 min",
-        estratto: "Metà codice scritto, l'altra metà nella testa, e poi il buio. Quando la rete cade durante la consegna, non è tecnologia, è una tragedia greca.",
-        immagine: "assets/laboratorio-caos.jpeg",
-        immagineAlt: "Postazione di laboratorio informatico con schermi che mostrano errori di rete",
+        estratto: "Un'assemblea importante, la voglia di discutere, ma la tecnologia ha giocato a nostro sfavore.",
         contenuto: [
-            "Eravamo tutti lì, concentrati sul Java, il ticchettio delle tastiere era l'unico suono nel Lab 4. Mancavano dieci minuti alla fine della verifica. Improvvisamente, il silenzio. 'Prof, non carica più'. 'Prof, GitHub non va'.",
-            "La rete è saltata. Qualcuno dice che un cavo è stato calpestato, altri sospettano che il server abbia deciso di scioperare. La faccia del prof è passata dal 'sarà un attimo' al 'panico totale'. Noi? Noi abbiamo visto ore di debug svanire nel nulla perché il salvataggio automatico non aveva fatto il suo dovere.",
-            "In quel momento capisci che puoi avere il PC più veloce del mondo, ma se un cavo ethernet decide di darti l'addio, sei solo un ragazzo triste davanti a uno schermo nero. Alla fine abbiamo consegnato su chiavetta, manco fossimo nel 2005."
-        ]
-    },
-    {
-        id: "macchinette-intervallo-lotta-per-il-cibo",
-        titolo: "Assalto alle macchinette: i 10 minuti più lunghi della giornata",
-        categoria: "Scuola",
-        autore: "Uno Studente affamato",
-        data: "2026-12-05",
-        tempoLettura: "2 min",
-        estratto: "Niente bar? Nessun problema, ci sono le macchinette. O meglio, c'è la fila infinita davanti alle macchinette. Ecco la cronaca di un intervallo tipo.",
-        immagine: "assets/macchinette-scuola.jpeg",
-        immagineAlt: "Studenti in fila davanti alle macchinette automatiche nel corridoio della scuola",
-        contenuto: [
-            "Suona la campanella. Non è un segnale di riposo, è lo sparo d'inizio di una gara. L'obiettivo è uno solo: la macchinetta del corridoio C. Se arrivi primo, hai le patatine. Se arrivi decimo, ti accontenti di quel pacchetto di cracker integrali che sta lì da ottobre.",
-            "La tensione sale quando la moneta non viene accettata. La sputi, la sfreghi sui pantaloni, la rimetti dentro. Niente. Intanto dietro di te la fila preme, qualcuno sbuffa, un altro ti chiede se hai due euro in pezzi da cinquanta centesimi. È un mercato, non un corridoio.",
-            "E poi c'è il dramma supremo: il prodotto che resta incastrato a metà. Lo guardi lì, appeso alla spirale, e capisci che oggi la tua merenda resterà un sogno. Cinque minuti dopo, la campanella richiama tutti in classe. Torniamo ai banchi affamati, ma pronti a riprovarci domani."
-        ]
-    },
-    {
-        id: "assemblea-istituto-palestra-proposte-scartate",
-        titolo: "Assemblea in palestra: tra la voglia di cambiare e i soliti problemi tecnici",
-        categoria: "Opinioni",
-        autore: "Redazione BlogCesaris",
-        data: "2026-12-15",
-        tempoLettura: "3 min",
-        estratto: "Palestra gelata, microfoni che fischiano e noi che cerchiamo di farci sentire. L'assemblea è il momento in cui la scuola diventa nostra, o almeno ci proviamo.",
-        immagine: "assets/assemblea-palestra.jpeg",
-        immagineAlt: "Palestra piena di studenti, rappresentanti su un tavolino con microfono",
-        contenuto: [
-            "Entrare in palestra per l'assemblea è sempre un'esperienza. L'odore di gomma, il freddo che sale dalle suole e quel brusio di centinaia di persone che non vedono l'ora di saltare un'ora di mate. Ma quest'anno l'aria era diversa, c'era voglia di parlare di cose serie.",
-            "Peccato che l'impianto audio abbia deciso di remare contro. Ogni volta che un rappresentante provava a fare un discorso serio sulla manutenzione o sui laboratori, un fischio assordante copriva tutto. Abbiamo passato metà tempo a urlare 'non si sente!' e l'altra metà a cercare di non congelare sui gradoni.",
-            "Nonostante tutto, vedere i ragazzi di quinta che si battono per migliorare la scuola per chi verrà dopo fa effetto. Magari non risolveremo tutto oggi, ma almeno abbiamo dimostrato che al Cesaris non stiamo solo a scaldare (poco) i banchi."
+            "Tutti aspettavano con un po' di entusiasmo l'assemblea, anche perché significava saltare un'ora di matematica. Quest'anno, però, c'era anche voglia di affrontare argomenti importanti e parlare di quello che non funziona nella nostra scuola.",
+            "Peccato che la tecnologia non fosse proprio dalla nostra parte. Ogni volta che un rappresentante cercava di parlare di manutenzione o dei problemi dei laboratori, partiva un fischio assordante che copriva praticamente tutto. Alla fine, abbiamo passato metà del tempo a gridare «non si sente!» e l'altra metà a cercare di resistere al freddo dei gradoni.",
+            "Nonostante i problemi tecnici, è stato bello vedere soprattutto i ragazzi di quinta impegnarsi per cercare di migliorare la scuola, anche pensando a chi la frequenterà nei prossimi anni. Forse non riusciremo a risolvere tutto in un solo giorno, ma almeno abbiamo dimostrato che al Cesaris non siamo qui soltanto per scaldare (e neanche troppo) i banchi."
         ]
     },
     {
         id: "intervallo-5-minuti-record-mondiale",
         titolo: "Intervallo di 5 minuti: il record mondiale di velocità del Cesaris",
         categoria: "Opinioni",
-        autore: "Uno Studente senza fiato",
+        autore: "Luca Sanseverino",
         data: "2026-12-18",
         tempoLettura: "1 min",
         estratto: "In altri posti lo chiamano riposo. Qui al Cesaris lo chiamano 'corsa contro il tempo'. Ecco perché 300 secondi non bastano neanche per sbadigliare.",
-        immagine: "assets/orologio-scuola.jpeg",
-        immagineAlt: "Orologio da parete di una scuola che segna la fine dell'intervallo",
         contenuto: [
-            "Cinque minuti. 300 secondi. Al Cesaris l'intervallo non è una pausa, è una disciplina olimpica. Appena suona la campanella devi decidere: o vai in bagno, o vai alla macchinetta, o parli con qualcuno. Scegliere due di queste cose significa arrivare in ritardo alla lezione successiva.",
-            "Il tempo di chiudere il libro, alzarsi e arrivare nel corridoio, e sono già passati due minuti. Se poi la macchinetta decide di non leggere la moneta, la tua colazione diventa ufficialmente il tuo pranzo. Cinque minuti bastano appena per ricordarsi come ci si chiama, non certo per riposare il cervello dopo due ore di elettronica o sistemi.",
-            "Ma forse è un allenamento segreto: ci preparano a un futuro dove tutto è veloce, frenetico e senza pause. O forse, più semplicemente, chi ha deciso l'orario non ha mai provato a fare le scale del Cesaris in meno di 60 secondi."
+            "Cinque minuti, appena 300 secondi. Al Cesaris l'intervallo sembra più una gara contro il tempo che un momento per rilassarsi. Appena suona la campanella devi già organizzarti: bagno, macchinetta o due chiacchiere con gli amici. Fare tutte e tre le cose è praticamente impossibile, a meno che tu non voglia arrivare in ritardo alla lezione successiva.",
+            "Il bello è che tra chiudere il libro, prepararsi e raggiungere il corridoio se ne vanno già un paio di minuti. E se poi la macchinetta decide di non accettare la moneta, puoi anche dire addio alla tua merenda.",
+            "Cinque minuti non bastano nemmeno per staccare un attimo la testa, soprattutto dopo due ore di elettronica o sistemi. Altro che pausa! Forse l'obiettivo è allenarci a vivere sempre di corsa, oppure chi ha stabilito la durata dell'intervallo non ha mai provato a fare le scale del Cesaris con un panino in mano e il tempo contato."
         ]
     }
 ];
