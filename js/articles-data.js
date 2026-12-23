@@ -40,7 +40,7 @@ window.BLOG_CATEGORIES = [
 window.BLOG_ARTICLES = [
     {
         id: "venerdi-nero-caloriferi-freddo-assenza",
-        titolo: "Venerdì 4 novembre: caloriferi spenti, caos comunicazioni e l'assenza confermata",
+        titolo: "Mercoledì 4 novembre: caloriferi spenti, caos comunicazioni e l'assenza confermata",
         categoria: "Scuola",
         autore: "Uno Studente del Cesaris",
         data: "2026-11-04",
