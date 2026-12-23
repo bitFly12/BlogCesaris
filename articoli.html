@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
     <meta charset="UTF-8">
@@ -7,6 +7,7 @@
     <meta name="description" content="Consulta e filtra tutti gli articoli pubblicati dalla redazione studentesca dell'Istituto Cesaris di Casalpusterlengo.">
     <link rel="canonical" href="https://blogcesaris.it/articoli.html">
     <link rel="icon" type="image/png" href="assets/logo.png">
+    <meta name="theme-color" content="#162a60">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,30 +15,18 @@
 
     <header class="site-header">
         <div class="container header-inner">
-            <a class="brand" href="index.html" aria-label="BlogCesaris - Home">
-                <img class="brand-logo" src="assets/logo.png" alt="Logo BlogCesaris" width="40" height="40">
-                <span>BlogCesaris</span>
+            <a class="brand" href="index.html">
+                <img src="assets/logo.png" alt="" width="24" height="24">
+                BlogCesaris
             </a>
-
-            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Apri menu di navigazione">
-                <span class="nav-toggle-bars" aria-hidden="true">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </span>
-                <span>Menu</span>
-            </button>
-
+            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
             <nav class="site-nav" id="siteNav" aria-label="Navigazione principale">
                 <ul class="nav-list">
-                    <li><a href="index.html">Home</a></li>
                     <li><a href="articoli.html" aria-current="page">Articoli</a></li>
                     <li><a href="categorie.html">Categorie</a></li>
                     <li><a href="about.html">Chi siamo</a></li>
-                    <li><a href="guidelines.html">Linee guida</a></li>
-                    <li><a href="code-of-conduct.html">Codice deontologico</a></li>
                     <li><a href="contact.html">Contatti</a></li>
-                    <li><a class="nav-cta" href="candidatura.html">Diventa reporter</a></li>
+                    <li><a href="candidatura.html">Diventa reporter</a></li>
                 </ul>
             </nav>
         </div>
@@ -46,15 +35,14 @@
     <main id="contenuto">
         <section class="page-hero">
             <div class="container">
-                <p class="eyebrow">Archivio</p>
                 <h1>Tutti gli articoli</h1>
-                <p class="lead">Cerca per titolo, autore o argomento oppure filtra per categoria.</p>
+                <p class="lead">Cerca una parola, un autore o scegli un argomento.</p>
             </div>
         </section>
 
         <section class="section">
             <div class="container">
-                <div class="filters-bar">
+                <div class="filters">
                     <div class="field">
                         <label for="articleSearch">Cerca negli articoli</label>
                         <input type="search" id="articleSearch" placeholder="Es. torneo, assemblea, libro..." autocomplete="off">
@@ -66,47 +54,24 @@
                         </select>
                     </div>
                 </div>
-                <p class="results-count" id="articlesCount" aria-live="polite"></p>
-                <div class="articles-list" id="articlesGrid"></div>
+                <p class="meta" id="articlesCount" aria-live="polite"></p>
+                <div class="list" id="articlesGrid"></div>
             </div>
         </section>
     </main>
 
     <footer class="site-footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <h3>BlogCesaris</h3>
-                    <p>Giornale Scolastico dell'Istituto Cesaris, Casalpusterlengo (Italia).</p>
-                    <p><a href="mailto:help@blogcesaris.it">help@blogcesaris.it</a></p>
-                </div>
-                <div class="footer-col">
-                    <h3>Sezioni</h3>
-                    <ul class="footer-links">
-                        <li><a href="articoli.html">Tutti gli articoli</a></li>
-                        <li><a href="categorie.html">Categorie</a></li>
-                        <li><a href="about.html">Chi siamo</a></li>
-                    <li><a href="guidelines.html">Linee guida</a></li>
-                    <li><a href="code-of-conduct.html">Codice deontologico</a></li>
-                        <li><a href="candidatura.html">Diventa reporter</a></li>
-                        <li><a href="contact.html">Contatti</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h3>Informazioni legali</h3>
-                    <ul class="footer-links">
-                        <li><a href="privacy.html">Privacy Policy</a></li>
-                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
-                        <li><a href="terms.html">Termini di servizio</a></li>
-                        <li><a href="guidelines.html">Linee guida</a></li>
-                        <li><button type="button" class="footer-link-btn" data-open-cookie-banner>Preferenze cookie</button></li>
-                        <li><a href="https://cesaris.edu.it/" target="_blank" rel="noopener noreferrer">IIS Cesaris - Sito ufficiale</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; <span data-current-year>2026</span> BlogCesaris. Tutti i diritti riservati.</p>
-            </div>
+            <ul class="footer-links">
+                <li><a href="guidelines.html">Linee guida</a></li>
+                <li><a href="code-of-conduct.html">Codice deontologico</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+                <li><a href="cookie-policy.html">Cookie</a></li>
+                <li><a href="terms.html">Termini di servizio</a></li>
+                <li><button type="button" data-open-cookie-banner>Preferenze cookie</button></li>
+            </ul>
+            <p>BlogCesaris, giornale scolastico dell’Istituto Cesaris di Casalpusterlengo.</p>
+            <p><a href="mailto:help@blogcesaris.it">help@blogcesaris.it</a> <br><a href="https://cesaris.edu.it/" target="_blank" rel="noopener noreferrer">Sito della scuola</a></p>
         </div>
     </footer>
 

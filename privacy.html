@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
     <meta charset="UTF-8">
@@ -7,37 +7,26 @@
     <meta name="description" content="Informativa sulla privacy ai sensi del GDPR per il sito statico BlogCesaris dell'Istituto Cesaris di Casalpusterlengo.">
     <link rel="canonical" href="https://blogcesaris.it/privacy.html">
     <link rel="icon" type="image/png" href="assets/logo.png">
+    <meta name="theme-color" content="#162a60">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <a class="skip-link" href="#contenuto">Salta al contenuto principale</a>
 
     <header class="site-header">
-        <div class="container container-header header-inner">
-            <a class="brand" href="index.html" aria-label="BlogCesaris - Home">
-                <img class="brand-logo" src="assets/logo.png" alt="Logo BlogCesaris" width="40" height="40">
-                <span>BlogCesaris</span>
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <img src="assets/logo.png" alt="" width="24" height="24">
+                BlogCesaris
             </a>
-
-            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Apri menu di navigazione">
-                <span class="nav-toggle-bars" aria-hidden="true">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </span>
-                <span>Menu</span>
-            </button>
-
+            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
             <nav class="site-nav" id="siteNav" aria-label="Navigazione principale">
                 <ul class="nav-list">
-                    <li><a href="index.html">Home</a></li>
                     <li><a href="articoli.html">Articoli</a></li>
                     <li><a href="categorie.html">Categorie</a></li>
                     <li><a href="about.html">Chi siamo</a></li>
-                    <li><a href="guidelines.html">Linee guida</a></li>
-                    <li><a href="code-of-conduct.html">Codice</a></li>
                     <li><a href="contact.html">Contatti</a></li>
-                    <li><a class="nav-cta" href="candidatura.html">Diventa reporter</a></li>
+                    <li><a href="candidatura.html">Diventa reporter</a></li>
                 </ul>
             </nav>
         </div>
@@ -45,15 +34,14 @@
 
     <main id="contenuto">
         <section class="page-hero">
-            <div class="container">
-                <p class="eyebrow">GDPR · Italia</p>
+            <div class="container narrow">
                 <h1>Privacy Policy</h1>
                 <p class="lead">Informativa sul trattamento dei dati personali per gli utenti di BlogCesaris.</p>
             </div>
         </section>
 
         <section class="section">
-            <div class="container prose">
+            <div class="container narrow prose">
                 <h2>1. Titolare del trattamento</h2>
                 <p>Il titolare del trattamento dei dati è l'<strong>Istituto d'Istruzione Superiore "A. Cesaris"</strong> (in persona del Dirigente Scolastico pro-tempore), in qualità di istituto scolastico di riferimento del giornale studentesco BlogCesaris.<br>
                 Sede: Viale Cadorna 7, 26841 Casalpusterlengo (LO), Italia.<br>
@@ -63,7 +51,7 @@
                 <p>BlogCesaris è un sito statico senza registrazione account, senza database utenti e senza moduli di invio automatico:</p>
                 <ul>
                     <li><strong>Prima della tua scelta sui cookie:</strong> il sito non scrive nulla in <code>localStorage</code>, <code>sessionStorage</code> o cookie del browser e non carica script di tracciamento o analytics.</li>
-                    <li><strong>Se rifiuti i cookie:</strong> eliminiamo eventuali cookie non essenziali e salviamo solo la preferenza tecnica locale <code>blogcesaris_cookie_consent = "rejected"</code> in <code>localStorage</code>, così il banner non ricompare a ogni pagina.</li>
+                    <li><strong>Se rifiuti i cookie:</strong> salviamo solo la preferenza tecnica locale <code>blogcesaris_cookie_consent = "rejected"</code> in <code>localStorage</code>, così il banner non ricompare a ogni pagina.</li>
                     <li><strong>Se accetti:</strong> salviamo nel browser la sola preferenza tecnica locale <code>blogcesaris_cookie_consent = "accepted"</code> in <code>localStorage</code> per non mostrare di nuovo il banner.</li>
                     <li><strong>Dati tecnici di rete (hosting):</strong> per inviare le pagine HTML dal server al browser, la piattaforma di hosting (GitHub Pages) gestisce tecnicamente i normali dati di connessione HTTP.</li>
                     <li><strong>Email inviate volontariamente:</strong> se scrivi a <a href="mailto:help@blogcesaris.it">help@blogcesaris.it</a> (es. per contatti o candidatura reporter), trattiamo il tuo indirizzo email e il contenuto del messaggio solo per risponderti.</li>
@@ -83,7 +71,7 @@
                 <p>Per esercitare i tuoi diritti scrivi a <a href="mailto:help@blogcesaris.it">help@blogcesaris.it</a> indicando come oggetto "Richiesta privacy GDPR".</p>
 
                 <div class="btn-group">
-                    <a href="cookie-policy.html" class="btn btn-secondary">Leggi la Cookie Policy</a>
+                    <a href="cookie-policy.html" class="btn">Leggi la Cookie Policy</a>
                     <a href="index.html" class="btn btn-primary">Torna alla Home</a>
                 </div>
             </div>
@@ -92,39 +80,16 @@
 
     <footer class="site-footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <h3>BlogCesaris</h3>
-                    <p>Giornale Scolastico dell'Istituto Cesaris, Casalpusterlengo (Italia).</p>
-                    <p><a href="mailto:help@blogcesaris.it">help@blogcesaris.it</a></p>
-                </div>
-                <div class="footer-col">
-                    <h3>Sezioni</h3>
-                    <ul class="footer-links">
-                        <li><a href="articoli.html">Tutti gli articoli</a></li>
-                        <li><a href="categorie.html">Categorie</a></li>
-                        <li><a href="about.html">Chi siamo</a></li>
-                    <li><a href="guidelines.html">Linee guida</a></li>
-                    <li><a href="code-of-conduct.html">Codice</a></li>
-                        <li><a href="candidatura.html">Diventa reporter</a></li>
-                        <li><a href="contact.html">Contatti</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h3>Informazioni legali</h3>
-                    <ul class="footer-links">
-                        <li><a href="privacy.html">Privacy Policy</a></li>
-                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
-                        <li><a href="terms.html">Termini di servizio</a></li>
-                        <li><a href="guidelines.html">Linee guida</a></li>
-                        <li><button type="button" class="footer-link-btn" data-open-cookie-banner>Preferenze cookie</button></li>
-                        <li><a href="https://cesaris.edu.it/" target="_blank" rel="noopener noreferrer">IIS Cesaris - Sito ufficiale</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; <span data-current-year>2026</span> BlogCesaris. Tutti i diritti riservati.</p>
-            </div>
+            <ul class="footer-links">
+                <li><a href="guidelines.html">Linee guida</a></li>
+                <li><a href="code-of-conduct.html">Codice deontologico</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+                <li><a href="cookie-policy.html">Cookie</a></li>
+                <li><a href="terms.html">Termini di servizio</a></li>
+                <li><button type="button" data-open-cookie-banner>Preferenze cookie</button></li>
+            </ul>
+            <p>BlogCesaris, giornale scolastico dell’Istituto Cesaris di Casalpusterlengo.</p>
+            <p><a href="mailto:help@blogcesaris.it">help@blogcesaris.it</a> <br><a href="https://cesaris.edu.it/" target="_blank" rel="noopener noreferrer">Sito della scuola</a></p>
         </div>
     </footer>
 
