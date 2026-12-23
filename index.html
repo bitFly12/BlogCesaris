@@ -41,9 +41,9 @@
     <a class="skip-link" href="#contenuto">Salta al contenuto principale</a>
 
     <header class="site-header">
-        <div class="container header-inner">
+        <div class="container container-header header-inner">
             <a class="brand" href="index.html" aria-label="BlogCesaris - Home">
-                <img class="brand-logo" src="assets/logo.png" alt="Logo BlogCesaris" width="40" height="40">
+                <img class="brand-logo" src="assets/logo.png" alt="Logo BlogCesaris" width="38" height="38">
                 <span>BlogCesaris</span>
             </a>
 
@@ -59,11 +59,11 @@
             <nav class="site-nav" id="siteNav" aria-label="Navigazione principale">
                 <ul class="nav-list">
                     <li><a href="index.html" aria-current="page">Home</a></li>
-                    <li><a href="articoli.html">Tutti gli articoli</a></li>
+                    <li><a href="articoli.html">Articoli</a></li>
                     <li><a href="categorie.html">Categorie</a></li>
                     <li><a href="about.html">Chi siamo</a></li>
                     <li><a href="guidelines.html">Linee guida</a></li>
-                    <li><a href="code-of-conduct.html">Codice deontologico</a></li>
+                    <li><a href="code-of-conduct.html">Codice</a></li>
                     <li><a href="contact.html">Contatti</a></li>
                     <li><a class="nav-cta" href="candidatura.html">Diventa reporter</a></li>
                 </ul>
@@ -73,26 +73,71 @@
 
     <main id="contenuto">
         <section class="hero">
-            <div class="container hero-inner">
+            <div class="container hero-grid">
                 <div class="hero-copy">
                     <p class="eyebrow">Istituto Cesaris · Casalpusterlengo</p>
-                    <h1>Giornale scolastico BlogCesaris</h1>
-                    <p class="lead">Notizie, approfondimenti e vita scolastica raccontati dagli studenti. Tutte le altre sezioni sono nel menu in alto.</p>
+                    <h1>BlogCesaris</h1>
+                    <p class="lead">Il giornale scolastico scritto dagli studenti. Notizie, storie e opinioni dalla nostra scuola.</p>
                     <div class="btn-group">
-                        <a class="btn btn-gold" href="#articoli">Leggi gli articoli</a>
+                        <a class="btn btn-gold" href="#articoli">Ultimi articoli</a>
                         <a class="btn btn-outline-light" href="candidatura.html">Diventa reporter</a>
                     </div>
                 </div>
+                <aside class="hero-featured" id="heroFeatured" aria-label="Ultimo articolo in evidenza">
+                    <noscript>
+                        <div class="hero-featured-body">
+                            <p class="eyebrow">Articoli</p>
+                            <h2 class="hero-featured-title">Attiva JavaScript per l'archivio interattivo</h2>
+                            <p class="hero-featured-excerpt">Puoi contattare la redazione a help@blogcesaris.it o visitare le sezioni informative dal menu in alto.</p>
+                        </div>
+                    </noscript>
+                </aside>
             </div>
         </section>
 
-        <section class="section" id="articoli">
+        <section class="section section-parchment" id="articoli">
             <div class="container">
-                <div class="section-heading">
-                    <h2>Articoli</h2>
-                    <a href="articoli.html">Vedi archivio e filtri</a>
+                <div class="section-heading reveal">
+                    <h2>Ultimi articoli</h2>
+                    <a class="section-heading-link" href="articoli.html">Vedi archivio e filtri</a>
                 </div>
-                <div class="articles-list" id="homeArticlesGrid"></div>
+                <div class="articles-list articles-list-home" id="homeArticlesGrid"></div>
+                <div class="articles-showcase" id="homeArticlesShowcase" aria-hidden="true"></div>
+            </div>
+        </section>
+
+        <section class="section" id="categorie">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <h2>Categorie</h2>
+                    <a class="section-heading-link" href="categorie.html">Tutte le categorie</a>
+                </div>
+                <div class="simple-grid" id="homeCategoriesGrid"></div>
+            </div>
+        </section>
+
+        <section class="section section-parchment" id="chi-siamo">
+            <div class="container split-grid">
+                <div class="about-brief reveal">
+                    <p class="eyebrow">La redazione</p>
+                    <h2>Chi siamo</h2>
+                    <p>Il Giornale Scolastico Cesaris è il portale per le notizie, gli eventi e le storie dell'Istituto Cesaris di Casalpusterlengo.</p>
+                    <p>È gestito da studenti reporter supervisionati da un team di moderatori, con attenzione alla verifica delle fonti e al codice deontologico.</p>
+                    <div class="btn-group">
+                        <a class="btn btn-primary" href="about.html">Scopri di più</a>
+                        <a class="btn btn-secondary" href="code-of-conduct.html">Codice deontologico</a>
+                    </div>
+                </div>
+                <div class="cta-panel reveal" data-reveal-group="home-cta">
+                    <p class="eyebrow">Contatti</p>
+                    <h3>Scrivi alla redazione</h3>
+                    <p>Per proposte di articoli, correzioni o richieste sulla privacy usa solo la nostra email ufficiale.</p>
+                    <p><a href="mailto:help@blogcesaris.it">help@blogcesaris.it</a></p>
+                    <div class="btn-group">
+                        <a class="btn btn-primary" href="contact.html">Contatti</a>
+                        <a class="btn btn-secondary" href="candidatura.html">Diventa reporter</a>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
@@ -134,6 +179,8 @@
     </footer>
 
     <script src="js/articles-data.js"></script>
-    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

@@ -13,7 +13,7 @@
     <a class="skip-link" href="#contenuto">Salta al contenuto principale</a>
 
     <header class="site-header">
-        <div class="container header-inner">
+        <div class="container container-header header-inner">
             <a class="brand" href="index.html" aria-label="BlogCesaris - Home">
                 <img class="brand-logo" src="assets/logo.png" alt="Logo BlogCesaris" width="40" height="40">
                 <span>BlogCesaris</span>
@@ -35,7 +35,7 @@
                     <li><a href="categorie.html">Categorie</a></li>
                     <li><a href="about.html">Chi siamo</a></li>
                     <li><a href="guidelines.html">Linee guida</a></li>
-                    <li><a href="code-of-conduct.html">Codice deontologico</a></li>
+                    <li><a href="code-of-conduct.html">Codice</a></li>
                     <li><a href="contact.html">Contatti</a></li>
                     <li><a class="nav-cta" href="candidatura.html">Diventa reporter</a></li>
                 </ul>
@@ -54,14 +54,19 @@
 
         <section class="section">
             <div class="container prose">
-                <h2>Nessun dato raccolto prima del consenso</h2>
-                <p>Appena apri BlogCesaris non viene salvato alcun cookie, nessun dato in <code>localStorage</code> e nessun dato in <code>sessionStorage</code>. Non vengono caricati Google Analytics, pixel o script di terze parti.</p>
+                <h2>Nessun tracciamento prima del consenso</h2>
+                <p>Appena apri BlogCesaris non viene salvato alcun cookie, nessun dato in <code>localStorage</code> e nessun dato in <code>sessionStorage</code>. Non vengono caricati Google Analytics, pixel o script di profilazione.</p>
                 <ul>
-                    <li><strong>Se clicchi "Rifiuta":</strong> il sito cancella eventuali chiavi/cookie locali presenti e non memorizza nulla sul tuo dispositivo.</li>
-                    <li><strong>Se clicchi "Accetta":</strong> viene memorizzata nel tuo browser solo la chiave tecnica qui sotto, così da ricordare la tua preferenza.</li>
+                    <li><strong>Se clicchi "Rifiuta":</strong> eliminiamo eventuali cookie presenti e salviamo solo la scelta tecnica locale <code>rejected</code> in <code>localStorage</code>, così il banner non ricompare a ogni pagina.</li>
+                    <li><strong>Se clicchi "Accetta":</strong> salviamo la scelta tecnica locale <code>accepted</code> in <code>localStorage</code>.</li>
                 </ul>
 
-                <h2>Unico strumento tecnico (solo in caso di accettazione)</h2>
+                <div class="notice-line">
+                    <p><strong>Stato attuale nel tuo browser:</strong> <span data-cookie-status>Verifica in corso...</span></p>
+                </div>
+
+                <h2>Unico dato tecnico salvato</h2>
+                <div class="table-scroll">
                 <table class="info-table">
                     <thead>
                         <tr>
@@ -75,11 +80,12 @@
                         <tr>
                             <td><code>blogcesaris_cookie_consent</code></td>
                             <td>localStorage (tecnico)</td>
-                            <td>Memorizza esclusivamente la scelta "accepted" effettuata nel banner cookie.</td>
-                            <td>Fino a rifiuto o cancellazione dal browser</td>
+                            <td>Memorizza esclusivamente la tua scelta ("accepted" o "rejected") per non ripresentare il banner a ogni pagina.</td>
+                            <td>Fino a modifica o cancellazione dal browser</td>
                         </tr>
                     </tbody>
                 </table>
+                </div>
 
                 <h2>Come modificare la tua scelta</h2>
                 <p>Puoi riaprire in ogni momento il banner cookie e cambiare la tua preferenza usando il pulsante qui sotto oppure dal link "Preferenze cookie" nel footer. Puoi anche cancellare i dati del sito direttamente dalle impostazioni del tuo browser.</p>
@@ -107,7 +113,7 @@
                         <li><a href="categorie.html">Categorie</a></li>
                         <li><a href="about.html">Chi siamo</a></li>
                     <li><a href="guidelines.html">Linee guida</a></li>
-                    <li><a href="code-of-conduct.html">Codice deontologico</a></li>
+                    <li><a href="code-of-conduct.html">Codice</a></li>
                         <li><a href="candidatura.html">Diventa reporter</a></li>
                         <li><a href="contact.html">Contatti</a></li>
                     </ul>
