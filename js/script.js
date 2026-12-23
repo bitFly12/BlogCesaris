@@ -62,16 +62,9 @@
     }
 
     function initHome() {
-        var feature = $("feature");
-        if (!feature || !articles.length) return;
-        var a = articles[0];
-        feature.innerHTML =
-            "<h2>" + esc(a.titolo) + "</h2>" +
-            '<p class="lead">' + esc(a.estratto) + "</p>" + meta(a) +
-            '<div class="btn-group"><a class="btn btn-primary" href="' + url(a) + '">Leggi l’articolo</a>' +
-            '<a class="btn" href="articoli.html">Tutti gli articoli</a></div>' +
-            (a.immagine ? '<img class="feature-image" src="' + esc(a.immagine) + '" alt="' + esc(a.immagineAlt) + '" width="1600" height="900">' : "");
-        $("latest").innerHTML = articles.slice(1, 4).map(function (x) { return card(x, "h3"); }).join("");
+        var latest = $("latest");
+        if (!articles.length || !latest) return;
+        latest.innerHTML = articles.slice(0, 3).map(function (x) { return card(x, "h3"); }).join("");
         $("topics").innerHTML = categories.filter(function (c) { return count(c.slug); }).map(function (c) {
             return '<a class="btn" href="' + categoryUrl(c.slug) + '">' + esc(c.titolo) + "</a>";
         }).join("");
